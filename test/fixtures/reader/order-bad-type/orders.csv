@@ -1,0 +1,4 @@
+order_id,customer_id,amount
+o1,c1,string
+o2,c1,string
+o3,c2,string

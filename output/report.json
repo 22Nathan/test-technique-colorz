@@ -1,0 +1,20 @@
+[
+  {
+    "id": "c1",
+    "name": "Alice Dupont",
+    "email": "alice@example.com",
+    "totalOrders": 2,
+    "totalOrderedAmount": 160.49,
+    "totalPaidAmount": 160.49,
+    "status": "balanced"
+  },
+  {
+    "id": "c2",
+    "name": "Bob Martin",
+    "email": "bob@example.com",
+    "totalOrders": 1,
+    "totalOrderedAmount": 15,
+    "totalPaidAmount": 15,
+    "status": "balanced"
+  }
+]

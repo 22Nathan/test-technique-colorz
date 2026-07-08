@@ -1,0 +1,4 @@
+payment_id,customer_id,amount,additional_field
+p1,c1,100.00,???
+p2,c1,60.49,???
+p3,c2,15.00,???
